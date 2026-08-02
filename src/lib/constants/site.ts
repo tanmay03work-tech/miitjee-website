@@ -129,6 +129,13 @@ export const NAV_ITEMS: NavItem[] = [
     href: "/test-series",
     children: [
       {
+        label: "CBT Software (Win & Android)",
+        href: "/#cbt-software",
+        icon: "💻",
+        description: "Official CBT Exam App (Live 2 Aug 2026)",
+        badge: "Live",
+      },
+      {
         label: "NEET Mock Test Series (Free)",
         href: "/test-series/neet",
         icon: "🩺",

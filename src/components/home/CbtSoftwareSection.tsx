@@ -1,0 +1,329 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { 
+  Download, 
+  Monitor, 
+  Smartphone, 
+  Sparkles, 
+  CheckCircle2, 
+  BarChart3, 
+  Clock, 
+  ShieldCheck, 
+  Zap, 
+  Laptop,
+  ArrowRight,
+  ChevronRight
+} from "lucide-react";
+
+export default function CbtSoftwareSection() {
+  const winDownloadUrl = "/cbt/MIITJEE-CBT-Exam-Setup.exe";
+  const apkDownloadUrl = "/cbt/MIITJEE-CBT-Exam.apk";
+
+  const features = [
+    {
+      icon: Monitor,
+      title: "Real NTA Exam Interface",
+      description: "Exact replica of NTA JEE Main, JEE Advanced & NEET test interface with question palette and section switching.",
+      color: "text-[#1C1CA5]",
+      bg: "bg-blue-50"
+    },
+    {
+      icon: BarChart3,
+      title: "Instant AIR & Deep Analytics",
+      description: "Get real-time All India Rank (AIR), subject-wise accuracy, percentile prediction, and time spent per question.",
+      color: "text-[#23205D]",
+      bg: "bg-indigo-50"
+    },
+    {
+      icon: Zap,
+      title: "Seamless Offline Mode",
+      description: "Download test papers on your app and take exams smoothly without worrying about internet drops.",
+      color: "text-[#1C1CA5]",
+      bg: "bg-sky-50"
+    },
+    {
+      icon: ShieldCheck,
+      title: "Secure & Fraud-Proof",
+      description: "Proctored test mode with automated time sync and result encryption built specifically for MIITJEE Digital students.",
+      color: "text-[#23205D]",
+      bg: "bg-purple-50"
+    }
+  ];
+
+  const questionStats = [
+    { label: "Answered", count: 42, color: "bg-emerald-500 text-white" },
+    { label: "Not Answered", count: 18, color: "bg-rose-500 text-white" },
+    { label: "Marked for Review", count: 8, color: "bg-amber-500 text-white" },
+    { label: "Not Visited", count: 7, color: "bg-gray-200 text-gray-700" }
+  ];
+
+  return (
+    <section id="cbt-software" className="py-24 bg-gradient-to-b from-[#0A1128] via-[#101B3B] to-[#0A1128] text-white relative overflow-hidden">
+      {/* Background Glow & Mesh Elements */}
+      <div 
+        className="absolute top-1/4 left-0 w-[600px] h-[600px] rounded-full blur-[150px] opacity-20 pointer-events-none"
+        style={{ background: "radial-gradient(circle, #3B82F6 0%, transparent 70%)" }}
+      />
+      <div 
+        className="absolute bottom-10 right-0 w-[600px] h-[600px] rounded-full blur-[150px] opacity-25 pointer-events-none"
+        style={{ background: "radial-gradient(circle, #FEFD12 0%, transparent 70%)" }}
+      />
+
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        
+        {/* Top Header Badge & Title */}
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <motion.div 
+            initial={{ opacity: 0, y: -20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-yellow-400/20 to-amber-500/20 border border-yellow-400/40 text-[#FEFD12] rounded-full text-xs md:text-sm font-bold uppercase tracking-wider mb-6 shadow-lg shadow-yellow-500/10"
+          >
+            <Sparkles className="w-4 h-4 text-[#FEFD12] animate-pulse" />
+            <span>MIITJEE Digital • CBT Test Series (Live 2nd August 2026)</span>
+          </motion.div>
+
+          <motion.h2 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight mb-6 text-white leading-tight"
+          >
+            Official CBT Exam Taking Software <br className="hidden sm:inline" />
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#FEFD12] via-yellow-200 to-amber-400">
+              For Desktop PC & Mobile
+            </span>
+          </motion.h2>
+
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="text-gray-300 text-base md:text-lg leading-relaxed font-sans"
+          >
+            Prepare for JEE Main, JEE Advanced & NEET on the exact NTA computer-based testing interface. 
+            Download the official software for Windows desktop or Android phone to participate in the CBT test series starting today, <strong className="text-white">2nd August 2026</strong>.
+          </motion.p>
+        </div>
+
+        {/* Main Grid: Content & Software Showcase */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+          
+          {/* Left Column: Download Cards & Quick Setup */}
+          <motion.div 
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="lg:col-span-6 space-y-8"
+          >
+            {/* Download Options Container */}
+            <div className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl p-8 shadow-2xl space-y-6">
+              <div className="flex items-center justify-between border-b border-white/10 pb-4">
+                <div>
+                  <h3 className="text-xl font-bold font-heading text-white">Download App & Setup</h3>
+                  <p className="text-sm text-gray-400 font-sans">Choose your operating system to start installation</p>
+                </div>
+                <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full">
+                  v1.0.0 Stable
+                </span>
+              </div>
+
+              {/* Action Buttons Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                
+                {/* Windows Download Button */}
+                <a
+                  href={winDownloadUrl}
+                  download="MIITJEE-CBT-Exam-Setup.exe"
+                  className="group relative flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#1C1CA5] to-[#121278] hover:from-[#2626c9] hover:to-[#18189c] text-white rounded-2xl transition-all duration-300 shadow-xl border border-blue-400/30 hover:border-yellow-400/50 hover:scale-[1.03] active:scale-[0.98]"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-3 group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-colors">
+                    <Monitor className="w-6 h-6" />
+                  </div>
+                  <div className="text-center">
+                    <div className="font-bold text-base font-heading">Download for Windows</div>
+                    <div className="text-xs text-blue-200 mt-1 flex items-center justify-center gap-1">
+                      <span>.EXE Setup</span> • <span>83.1 MB</span>
+                    </div>
+                  </div>
+                  <div className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-[#FEFD12] group-hover:underline">
+                    <Download className="w-4 h-4 animate-bounce" />
+                    Direct PC Installer
+                  </div>
+                </a>
+
+                {/* Android Download Button */}
+                <a
+                  href={apkDownloadUrl}
+                  download="MIITJEE-CBT-Exam.apk"
+                  className="group relative flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#00875A] to-[#005E3E] hover:from-[#00a36c] hover:to-[#00704a] text-white rounded-2xl transition-all duration-300 shadow-xl border border-emerald-400/30 hover:border-yellow-400/50 hover:scale-[1.03] active:scale-[0.98]"
+                >
+                  <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-3 group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-colors">
+                    <Smartphone className="w-6 h-6" />
+                  </div>
+                  <div className="text-center">
+                    <div className="font-bold text-base font-heading">Download for Android</div>
+                    <div className="text-xs text-emerald-200 mt-1 flex items-center justify-center gap-1">
+                      <span>.APK Package</span> • <span>22.1 MB</span>
+                    </div>
+                  </div>
+                  <div className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-[#FEFD12] group-hover:underline">
+                    <Download className="w-4 h-4 animate-bounce" />
+                    Direct Mobile APK
+                  </div>
+                </a>
+
+              </div>
+
+              {/* Installation Instructions */}
+              <div className="pt-2 text-xs text-gray-400 font-sans space-y-2 border-t border-white/5">
+                <div className="flex items-center gap-2 text-gray-300 font-semibold">
+                  <CheckCircle2 className="w-4 h-4 text-[#FEFD12]" />
+                  <span>Installation Guide:</span>
+                </div>
+                <ol className="list-decimal list-inside space-y-1 pl-1 text-gray-400">
+                  <li>Download the <strong className="text-white">.exe</strong> for Windows PC or <strong className="text-white">.apk</strong> for Android.</li>
+                  <li>Run the installer and grant necessary permissions if prompted.</li>
+                  <li>Log in using your registered <strong className="text-[#FEFD12]">MIITJEE Student ID & Password</strong>.</li>
+                </ol>
+              </div>
+            </div>
+
+            {/* Quick Features List */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {features.map((feat, idx) => {
+                const Icon = feat.icon;
+                return (
+                  <div key={idx} className="p-4 bg-white/5 border border-white/10 rounded-2xl flex items-start gap-3">
+                    <div className={`p-2.5 rounded-xl ${feat.bg} ${feat.color} shrink-0`}>
+                      <Icon className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h4 className="text-sm font-bold text-white mb-1 font-heading">{feat.title}</h4>
+                      <p className="text-xs text-gray-400 font-sans leading-relaxed">{feat.description}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+
+          </motion.div>
+
+          {/* Right Column: Software UI Mockup */}
+          <motion.div 
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, delay: 0.2 }}
+            className="lg:col-span-6 relative"
+          >
+            {/* Outer Mockup Frame */}
+            <div className="relative rounded-3xl p-4 md:p-6 bg-gradient-to-b from-gray-800/80 to-gray-900/90 border border-gray-700/60 shadow-2xl shadow-blue-900/40 backdrop-blur-xl overflow-hidden">
+              
+              {/* Top Window Bar */}
+              <div className="flex items-center justify-between border-b border-gray-700/80 pb-4 mb-4">
+                <div className="flex items-center gap-2">
+                  <div className="w-3.5 h-3.5 rounded-full bg-rose-500" />
+                  <div className="w-3.5 h-3.5 rounded-full bg-amber-500" />
+                  <div className="w-3.5 h-3.5 rounded-full bg-emerald-500" />
+                  <span className="ml-2 text-xs font-mono text-gray-400">MIITJEE Digital CBT v1.0.0 — NTA Live Test Simulator</span>
+                </div>
+                <div className="flex items-center gap-2 px-3 py-1 bg-blue-500/20 border border-blue-400/30 rounded-full text-xs font-mono text-blue-300">
+                  <Clock className="w-3.5 h-3.5 animate-spin" />
+                  <span>Time Left: 02:45:18</span>
+                </div>
+              </div>
+
+              {/* Inner CBT Interface Mockup */}
+              <div className="bg-[#0D1527] border border-gray-800 rounded-2xl p-4 sm:p-6 text-sans text-xs space-y-5">
+                
+                {/* Exam Title & Subject Header */}
+                <div className="flex flex-wrap items-center justify-between gap-2 bg-[#16223B] p-3 rounded-xl border border-gray-700/50">
+                  <div>
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-yellow-400">JEE MAIN 2026 FULL MOCK #01</span>
+                    <h4 className="text-sm font-bold text-white">Section: Physics (Part A)</h4>
+                  </div>
+                  <div className="flex gap-2">
+                    <span className="px-2.5 py-1 bg-emerald-500/20 text-emerald-300 rounded font-semibold text-[11px]">Marks: +4 / -1</span>
+                    <span className="px-2.5 py-1 bg-blue-500/20 text-blue-300 rounded font-semibold text-[11px]">Q. 14 of 75</span>
+                  </div>
+                </div>
+
+                {/* Sample Question Box */}
+                <div className="bg-[#111C33] p-4 rounded-xl border border-gray-800 space-y-3">
+                  <div className="text-gray-300 font-medium text-xs sm:text-sm leading-relaxed">
+                    <strong className="text-white">Q.14:</strong> A particle executes SHM along a straight line with frequency <code className="text-yellow-300 bg-black/40 px-1 py-0.5 rounded">f = 2 Hz</code>. If its maximum velocity is <code className="text-yellow-300 bg-black/40 px-1 py-0.5 rounded">4π m/s</code>, find the amplitude of oscillation.
+                  </div>
+                  
+                  {/* Options */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-2">
+                    {[
+                      { key: "A", val: "1.0 metre", active: true },
+                      { key: "B", val: "2.0 metres", active: false },
+                      { key: "C", val: "0.5 metres", active: false },
+                      { key: "D", val: "4.0 metres", active: false }
+                    ].map((opt) => (
+                      <div 
+                        key={opt.key}
+                        className={`p-2.5 rounded-lg border flex items-center gap-2 cursor-pointer transition-colors ${
+                          opt.active 
+                            ? "bg-blue-600/30 border-blue-500 text-white font-semibold" 
+                            : "bg-white/5 border-gray-800 text-gray-400 hover:bg-white/10"
+                        }`}
+                      >
+                        <span className={`w-5 h-5 rounded-full flex items-center justify-center text-[10px] font-bold ${opt.active ? "bg-blue-500 text-white" : "bg-gray-700 text-gray-300"}`}>
+                          {opt.key}
+                        </span>
+                        <span>{opt.val}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Question Palette Summary */}
+                <div className="pt-2 border-t border-gray-800">
+                  <div className="text-gray-400 font-semibold mb-2 flex items-center justify-between">
+                    <span>NTA Question Palette Status</span>
+                    <span className="text-[10px] text-gray-500">Auto-saved to cloud</span>
+                  </div>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    {questionStats.map((st, i) => (
+                      <div key={i} className="p-2 bg-[#16223B] rounded-lg flex items-center justify-between">
+                        <span className="text-gray-400 text-[10px]">{st.label}</span>
+                        <span className={`px-2 py-0.5 rounded text-[10px] font-bold ${st.color}`}>{st.count}</span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+              </div>
+
+              {/* Floating Highlight Banner */}
+              <div className="mt-4 p-3 bg-gradient-to-r from-yellow-500/20 to-amber-500/20 border border-yellow-500/30 rounded-xl flex items-center justify-between text-xs">
+                <div className="flex items-center gap-2 text-yellow-200">
+                  <Sparkles className="w-4 h-4 text-yellow-400 shrink-0 animate-pulse" />
+                  <span>Start testing now on your device!</span>
+                </div>
+                <a 
+                  href={winDownloadUrl} 
+                  download 
+                  className="px-3 py-1 bg-yellow-400 text-black font-bold font-heading rounded-lg hover:bg-yellow-300 transition-colors text-[11px]"
+                >
+                  Download .EXE
+                </a>
+              </div>
+
+            </div>
+          </motion.div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+}

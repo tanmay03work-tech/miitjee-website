@@ -6,6 +6,8 @@ import StatsSection from "@/components/home/StatsSection";
 import ResultsShowcase from "@/components/home/ResultsShowcase";
 import ProgramsOverview from "@/components/home/ProgramsOverview";
 import CollegePredictorCTA from "@/components/home/CollegePredictorCTA";
+import CbtSoftwareSection from "@/components/home/CbtSoftwareSection";
+import CbtPopupModal from "@/components/home/CbtPopupModal";
 
 const WhyMiitjee = dynamic(() => import("@/components/home/WhyMiitjee"));
 const FacultyShowcase = dynamic(() => import("@/components/home/FacultyShowcase"));
@@ -79,11 +81,13 @@ export default async function Home() {
 
   return (
     <div className="flex flex-col min-h-screen">
+      <CbtPopupModal />
       <HeroSection />
       <AllTimeHallOfFame />
       <StatsSection />
       <ResultsShowcase results={results || []} />
       <CollegePredictorCTA />
+      <CbtSoftwareSection />
       <ProgramsOverview />
       <WhyMiitjee />
       <FacultyShowcase faculty={faculty || []} />
