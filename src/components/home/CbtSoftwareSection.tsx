@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { 
-  Download, 
+  Globe, 
   Monitor, 
   Smartphone, 
   Sparkles, 
@@ -13,12 +13,11 @@ import {
   Zap, 
   Laptop,
   ArrowRight,
-  ChevronRight
+  ExternalLink
 } from "lucide-react";
 
 export default function CbtSoftwareSection() {
-  const winDownloadUrl = "/cbt/MIITJEE-CBT-Exam-Setup.exe";
-  const apkDownloadUrl = "/cbt/MIITJEE-CBT-Exam.apk";
+  const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app/MainTabs/Home";
 
   const features = [
     {
@@ -36,9 +35,9 @@ export default function CbtSoftwareSection() {
       bg: "bg-indigo-50"
     },
     {
-      icon: Zap,
-      title: "Seamless Offline Mode",
-      description: "Download test papers on your app and take exams smoothly without worrying about internet drops.",
+      icon: Globe,
+      title: "Instant Web Access",
+      description: "No heavy downloads or installation required. Open directly on Chrome, Edge, Safari on any device.",
       color: "text-[#1C1CA5]",
       bg: "bg-sky-50"
     },
@@ -92,9 +91,9 @@ export default function CbtSoftwareSection() {
             transition={{ duration: 0.6 }}
             className="text-3xl sm:text-4xl md:text-5xl font-black font-heading tracking-tight mb-6 text-white leading-tight"
           >
-            Official CBT Exam Taking Software <br className="hidden sm:inline" />
+            Official CBT Exam Taking Platform <br className="hidden sm:inline" />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-[#FEFD12] via-yellow-200 to-amber-400">
-              For Desktop PC & Mobile
+              Web Portal for Desktop PC & Mobile
             </span>
           </motion.h2>
 
@@ -106,14 +105,14 @@ export default function CbtSoftwareSection() {
             className="text-gray-300 text-base md:text-lg leading-relaxed font-sans"
           >
             Prepare for JEE Main, JEE Advanced & NEET on the exact NTA computer-based testing interface. 
-            Download the official software for Windows desktop or Android phone to participate in the CBT test series starting today, <strong className="text-white">2nd August 2026</strong>.
+            Access the official web version directly on any browser to participate in the CBT test series starting today, <strong className="text-white">2nd August 2026</strong>.
           </motion.p>
         </div>
 
         {/* Main Grid: Content & Software Showcase */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
           
-          {/* Left Column: Download Cards & Quick Setup */}
+          {/* Left Column: Download/Access Cards & Quick Setup */}
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -121,75 +120,60 @@ export default function CbtSoftwareSection() {
             transition={{ duration: 0.6 }}
             className="lg:col-span-6 space-y-8"
           >
-            {/* Download Options Container */}
+            {/* Access Container */}
             <div className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl p-8 shadow-2xl space-y-6">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div>
-                  <h3 className="text-xl font-bold font-heading text-white">Download App & Setup</h3>
-                  <p className="text-sm text-gray-400 font-sans">Choose your operating system to start installation</p>
+                  <h3 className="text-xl font-bold font-heading text-white">Live CBT Web Portal</h3>
+                  <p className="text-sm text-gray-400 font-sans">No installation required — Start test directly in your browser</p>
                 </div>
-                <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full">
-                  v1.0.0 Stable
+                <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                  Live Web Version
                 </span>
               </div>
 
-              {/* Action Buttons Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                
-                {/* Windows Download Button */}
+              {/* Action Button: Click here to join miitjee cbt */}
+              <div>
                 <a
-                  href={winDownloadUrl}
-                  download="MIITJEE-CBT-Exam-Setup.exe"
-                  className="group relative flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#1C1CA5] to-[#121278] hover:from-[#2626c9] hover:to-[#18189c] text-white rounded-2xl transition-all duration-300 shadow-xl border border-blue-400/30 hover:border-yellow-400/50 hover:scale-[1.03] active:scale-[0.98]"
+                  href={cbtWebPortalUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group relative flex items-center justify-between p-6 bg-gradient-to-r from-[#1C1CA5] via-[#2424b8] to-[#121278] hover:from-[#2626c9] hover:via-[#3232cf] hover:to-[#18189c] text-white rounded-2xl transition-all duration-300 shadow-xl border border-blue-400/40 hover:border-yellow-400/60 hover:scale-[1.02] active:scale-[0.98]"
                 >
-                  <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-3 group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-colors">
-                    <Monitor className="w-6 h-6" />
-                  </div>
-                  <div className="text-center">
-                    <div className="font-bold text-base font-heading">Download for Windows</div>
-                    <div className="text-xs text-blue-200 mt-1 flex items-center justify-center gap-1">
-                      <span>.EXE Setup</span> • <span>83.1 MB</span>
+                  <div className="flex items-center gap-4">
+                    <div className="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-all shadow-inner shrink-0">
+                      <Globe className="w-7 h-7" />
+                    </div>
+                    <div>
+                      <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FEFD12] uppercase tracking-wider mb-1">
+                        <Sparkles className="w-3.5 h-3.5" />
+                        Online Exam Portal
+                      </div>
+                      <div className="font-extrabold text-lg sm:text-xl font-heading text-white group-hover:text-yellow-200 transition-colors">
+                        Click Here to Join MIITJEE CBT
+                      </div>
+                      <div className="text-xs text-blue-200 mt-1 flex items-center gap-1.5">
+                        <span>Desktop PC</span> • <span>Laptop</span> • <span>Mobile Browser</span>
+                      </div>
                     </div>
                   </div>
-                  <div className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-[#FEFD12] group-hover:underline">
-                    <Download className="w-4 h-4 animate-bounce" />
-                    Direct PC Installer
+                  <div className="hidden sm:flex w-10 h-10 rounded-xl bg-white/10 items-center justify-center group-hover:bg-yellow-400 group-hover:text-black transition-all shrink-0">
+                    <ExternalLink className="w-5 h-5" />
                   </div>
                 </a>
-
-                {/* Android Download Button */}
-                <a
-                  href={apkDownloadUrl}
-                  download="MIITJEE-CBT-Exam.apk"
-                  className="group relative flex flex-col items-center justify-center p-6 bg-gradient-to-br from-[#00875A] to-[#005E3E] hover:from-[#00a36c] hover:to-[#00704a] text-white rounded-2xl transition-all duration-300 shadow-xl border border-emerald-400/30 hover:border-yellow-400/50 hover:scale-[1.03] active:scale-[0.98]"
-                >
-                  <div className="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center mb-3 group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-colors">
-                    <Smartphone className="w-6 h-6" />
-                  </div>
-                  <div className="text-center">
-                    <div className="font-bold text-base font-heading">Download for Android</div>
-                    <div className="text-xs text-emerald-200 mt-1 flex items-center justify-center gap-1">
-                      <span>.APK Package</span> • <span>22.1 MB</span>
-                    </div>
-                  </div>
-                  <div className="mt-4 inline-flex items-center gap-2 text-xs font-bold text-[#FEFD12] group-hover:underline">
-                    <Download className="w-4 h-4 animate-bounce" />
-                    Direct Mobile APK
-                  </div>
-                </a>
-
               </div>
 
-              {/* Installation Instructions */}
+              {/* Access Instructions */}
               <div className="pt-2 text-xs text-gray-400 font-sans space-y-2 border-t border-white/5">
                 <div className="flex items-center gap-2 text-gray-300 font-semibold">
                   <CheckCircle2 className="w-4 h-4 text-[#FEFD12]" />
-                  <span>Installation Guide:</span>
+                  <span>How to Join CBT:</span>
                 </div>
-                <ol className="list-decimal list-inside space-y-1 pl-1 text-gray-400">
-                  <li>Download the <strong className="text-white">.exe</strong> for Windows PC or <strong className="text-white">.apk</strong> for Android.</li>
-                  <li>Run the installer and grant necessary permissions if prompted.</li>
+                <ol className="list-decimal list-inside space-y-1.5 pl-1 text-gray-400">
+                  <li>Click on <strong className="text-white">"Click Here to Join MIITJEE CBT"</strong> button above.</li>
                   <li>Log in using your registered <strong className="text-[#FEFD12]">MIITJEE Student ID & Password</strong>.</li>
+                  <li>Select your test and start practicing in real-time NTA exam simulator mode.</li>
                 </ol>
               </div>
             </div>
@@ -231,7 +215,7 @@ export default function CbtSoftwareSection() {
                   <div className="w-3.5 h-3.5 rounded-full bg-rose-500" />
                   <div className="w-3.5 h-3.5 rounded-full bg-amber-500" />
                   <div className="w-3.5 h-3.5 rounded-full bg-emerald-500" />
-                  <span className="ml-2 text-xs font-mono text-gray-400">MIITJEE Digital CBT v1.0.0 — NTA Live Test Simulator</span>
+                  <span className="ml-2 text-xs font-mono text-gray-400">MIITJEE Digital CBT Web — NTA Live Test Simulator</span>
                 </div>
                 <div className="flex items-center gap-2 px-3 py-1 bg-blue-500/20 border border-blue-400/30 rounded-full text-xs font-mono text-blue-300">
                   <Clock className="w-3.5 h-3.5 animate-spin" />
@@ -307,14 +291,16 @@ export default function CbtSoftwareSection() {
               <div className="mt-4 p-3 bg-gradient-to-r from-yellow-500/20 to-amber-500/20 border border-yellow-500/30 rounded-xl flex items-center justify-between text-xs">
                 <div className="flex items-center gap-2 text-yellow-200">
                   <Sparkles className="w-4 h-4 text-yellow-400 shrink-0 animate-pulse" />
-                  <span>Start testing now on your device!</span>
+                  <span>Start testing now in your browser!</span>
                 </div>
                 <a 
-                  href={winDownloadUrl} 
-                  download 
-                  className="px-3 py-1 bg-yellow-400 text-black font-bold font-heading rounded-lg hover:bg-yellow-300 transition-colors text-[11px]"
+                  href={cbtWebPortalUrl} 
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-3.5 py-1.5 bg-yellow-400 text-black font-bold font-heading rounded-lg hover:bg-yellow-300 transition-colors text-[11px] flex items-center gap-1 shadow-md"
                 >
-                  Download .EXE
+                  <span>Launch CBT</span>
+                  <ExternalLink className="w-3 h-3" />
                 </a>
               </div>
 

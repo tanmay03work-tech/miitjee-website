@@ -129,10 +129,10 @@ export const NAV_ITEMS: NavItem[] = [
     href: "/test-series",
     children: [
       {
-        label: "CBT Software (Win & Android)",
+        label: "MIITJEE CBT Portal (Online)",
         href: "/#cbt-software",
         icon: "💻",
-        description: "Official CBT Exam App (Live 2 Aug 2026)",
+        description: "Official CBT Exam Web Portal",
         badge: "Live",
       },
       {

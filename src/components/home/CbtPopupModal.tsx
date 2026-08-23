@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Monitor, Smartphone, Sparkles, Download, ArrowRight, ShieldCheck, CheckCircle2 } from "lucide-react";
+import { X, Sparkles, ArrowRight, CheckCircle2, Globe, ExternalLink } from "lucide-react";
 
 export default function CbtPopupModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -31,8 +31,7 @@ export default function CbtPopupModal() {
     }
   };
 
-  const winDownloadUrl = "/cbt/MIITJEE-CBT-Exam-Setup.exe";
-  const apkDownloadUrl = "/cbt/MIITJEE-CBT-Exam.apk";
+  const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app/MainTabs/Home";
 
   return (
     <AnimatePresence>
@@ -82,12 +81,12 @@ export default function CbtPopupModal() {
               <h3 className="text-2xl sm:text-3xl font-black font-heading leading-tight text-white">
                 MIITJEE Digital <br />
                 <span className="bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 via-amber-400 to-yellow-500">
-                  CBT Exam Software Live!
+                  CBT Exam Portal Live!
                 </span>
               </h3>
 
               <p className="text-gray-300 font-sans text-xs sm:text-sm leading-relaxed max-w-sm mx-auto">
-                Official Computer-Based Test Series launched for MIITJEE students. Take live NTA JEE & NEET exams on your PC or Mobile device.
+                Official Computer-Based Test Series launched for MIITJEE students. Take live NTA JEE & NEET exams directly on your web browser.
               </p>
             </div>
 
@@ -103,43 +102,31 @@ export default function CbtPopupModal() {
               </div>
               <div className="flex items-center gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Available for Windows 10/11 Desktop PC & Android Smartphones</span>
+                <span>Works smoothly on Desktop PC, Laptop, Tablet & Mobile browsers</span>
               </div>
             </div>
 
             {/* Action Buttons */}
             <div className="space-y-3 relative z-10">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                {/* Windows Download */}
-                <a
-                  href={winDownloadUrl}
-                  download="MIITJEE-CBT-Exam-Setup.exe"
-                  className="flex items-center justify-center gap-2 px-4 py-3 bg-[#1C1CA5] hover:bg-[#2828c2] text-white text-xs font-bold font-heading rounded-xl transition-all shadow-lg border border-blue-400/30 hover:scale-[1.02] active:scale-[0.98]"
-                >
-                  <Monitor className="w-4 h-4 text-yellow-300" />
-                  <span>Windows (.exe)</span>
-                  <Download className="w-3.5 h-3.5 ml-auto text-blue-200" />
-                </a>
-
-                {/* Android Download */}
-                <a
-                  href={apkDownloadUrl}
-                  download="MIITJEE-CBT-Exam.apk"
-                  className="flex items-center justify-center gap-2 px-4 py-3 bg-[#00875A] hover:bg-[#00a36c] text-white text-xs font-bold font-heading rounded-xl transition-all shadow-lg border border-emerald-400/30 hover:scale-[1.02] active:scale-[0.98]"
-                >
-                  <Smartphone className="w-4 h-4 text-yellow-300" />
-                  <span>Android (.apk)</span>
-                  <Download className="w-3.5 h-3.5 ml-auto text-emerald-200" />
-                </a>
-              </div>
+              {/* Primary Join Button */}
+              <a
+                href={cbtWebPortalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full flex items-center justify-center gap-2.5 px-6 py-4 bg-gradient-to-r from-[#FEFD12] via-yellow-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-slate-950 text-base font-black font-heading rounded-2xl transition-all shadow-xl shadow-yellow-500/25 hover:scale-[1.02] active:scale-[0.98]"
+              >
+                <Globe className="w-5 h-5 text-slate-950 shrink-0" />
+                <span>Click Here to Join MIITJEE CBT</span>
+                <ExternalLink className="w-4 h-4 text-slate-950 shrink-0 ml-0.5" />
+              </a>
 
               {/* View Section CTA */}
               <button
                 onClick={scrollToCbtSection}
-                className="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-gradient-to-r from-yellow-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-slate-950 text-sm font-black font-heading rounded-xl transition-all shadow-lg shadow-yellow-500/20 hover:scale-[1.01]"
+                className="w-full flex items-center justify-center gap-2 px-4 py-2.5 bg-white/10 hover:bg-white/15 text-gray-300 hover:text-white text-xs font-semibold rounded-xl transition-colors border border-white/10"
               >
-                <span>Go to CBT Software Page</span>
-                <ArrowRight className="w-4 h-4" />
+                <span>Learn More About CBT Features</span>
+                <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
 
