@@ -111,28 +111,14 @@ export const NAV_ITEMS: NavItem[] = [
     href: "/test-series",
     children: [
       {
-        label: "MIITJEE CBT Portal",
+        label: "MIITJEE CBT Portal (Online)",
         href: "https://miitjee-mobile.vercel.app",
         icon: "💻",
         description: "Official CBT Exam Web Simulator",
         badge: "Live",
       },
       {
-        label: "Navigator Batch (75 Qs)",
-        href: "https://miitjee-mobile.vercel.app/exam/NAVIGTR1",
-        icon: "🚀",
-        description: "JEE Main 75 Qs Live Mock Exam",
-        badge: "JEE",
-      },
-      {
-        label: "Booster Batch (180 Qs)",
-        href: "https://miitjee-mobile.vercel.app/exam/BOOSTER1",
-        icon: "🩺",
-        description: "NEET 180 Qs Live Mock Exam",
-        badge: "NEET",
-      },
-      {
-        label: "NEET Mock Papers (PDF)",
+        label: "NEET Mock Papers (Free PDF)",
         href: "/test-series/neet",
         icon: "📄",
         description: "Download 5 free NEET mock papers",

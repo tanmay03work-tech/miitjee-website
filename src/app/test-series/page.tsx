@@ -7,9 +7,7 @@ export const metadata = {
 };
 
 export default function TestSeriesHubPage() {
-  const cbtMainUrl = "https://miitjee-mobile.vercel.app";
-  const cbtNavigatorUrl = "https://miitjee-mobile.vercel.app/exam/NAVIGTR1";
-  const cbtBoosterUrl = "https://miitjee-mobile.vercel.app/exam/BOOSTER1";
+  const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app";
 
   return (
     <div className="min-h-screen bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
@@ -38,90 +36,48 @@ export default function TestSeriesHubPage() {
           />
 
           <div className="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-6 space-y-4">
+            <div className="lg:col-span-7 space-y-4">
               <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full inline-flex items-center gap-1.5">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
                 Live Online Testing
               </span>
-              <h2 className="text-2xl sm:text-3xl font-black font-heading text-white">
-                Official CBT Exam Simulator
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-black font-heading text-white">
+                Official MIITJEE CBT Exam Portal
               </h2>
-              <p className="text-sm text-gray-300 font-sans leading-relaxed">
-                Take timed Computer-Based Tests designed exactly like real NTA JEE Main and NEET examinations. Instant AIR ranking, detailed subject analytics, and time-tracking included.
+              <p className="text-sm sm:text-base text-gray-300 font-sans leading-relaxed">
+                Take timed Computer-Based Tests designed exactly like real NTA JEE Main, JEE Advanced and NEET examinations. Get instant All India Rank (AIR), deep subject analytics, and time analysis.
               </p>
               
-              <div className="pt-2">
+              <div className="pt-3">
                 <a
-                  href={cbtMainUrl}
+                  href={cbtWebPortalUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 bg-gradient-to-r from-[#FEFD12] via-yellow-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-slate-950 font-black font-heading text-sm rounded-xl transition-all shadow-lg shadow-yellow-500/20 hover:scale-[1.02]"
+                  className="inline-flex items-center gap-2.5 px-7 py-4 bg-gradient-to-r from-[#FEFD12] via-yellow-400 to-amber-500 hover:from-yellow-300 hover:to-amber-400 text-slate-950 font-black font-heading text-base rounded-2xl transition-all shadow-xl shadow-yellow-500/25 hover:scale-[1.02]"
                 >
-                  <Globe className="w-4 h-4 text-slate-950" />
-                  <span>Enter Main CBT Portal</span>
-                  <ExternalLink className="w-4 h-4 text-slate-950" />
+                  <Globe className="w-5 h-5 text-slate-950" />
+                  <span>Launch MIITJEE CBT Portal</span>
+                  <ExternalLink className="w-4 h-4 text-slate-950 ml-1" />
                 </a>
               </div>
             </div>
 
-            {/* Direct Exam Cards */}
-            <div className="lg:col-span-6 grid sm:grid-cols-2 gap-4">
-              {/* Navigator Batch */}
-              <div className="p-5 rounded-2xl bg-white/5 border border-yellow-400/30 hover:border-yellow-400 backdrop-blur-md flex flex-col justify-between transition-all">
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="px-2 py-0.5 rounded bg-yellow-400 text-black text-[10px] font-black uppercase">
-                      JEE (75 Qs)
-                    </span>
-                    <Sparkles className="w-4 h-4 text-yellow-300" />
-                  </div>
-                  <h3 className="font-bold text-base text-white font-heading">
-                    Navigator Batch
-                  </h3>
-                  <p className="text-xs text-gray-300 mt-1">
-                    75 Questions • Full Length JEE Main Mock Test
-                  </p>
-                </div>
-                <div className="mt-4">
-                  <a
-                    href={cbtNavigatorUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-1.5 py-2 px-3 bg-yellow-400 hover:bg-yellow-300 text-black text-xs font-bold rounded-lg transition-colors"
-                  >
-                    <span>Start Exam</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+            {/* Quick Benefits Highlight Card */}
+            <div className="lg:col-span-5 p-6 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-md space-y-3.5 text-xs sm:text-sm">
+              <div className="text-xs font-bold uppercase tracking-wider text-yellow-400 font-heading">
+                CBT Portal Features
               </div>
-
-              {/* Booster Batch */}
-              <div className="p-5 rounded-2xl bg-white/5 border border-red-400/30 hover:border-red-400 backdrop-blur-md flex flex-col justify-between transition-all">
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="px-2 py-0.5 rounded bg-rose-500 text-white text-[10px] font-black uppercase">
-                      NEET (180 Qs)
-                    </span>
-                    <Sparkles className="w-4 h-4 text-rose-300" />
-                  </div>
-                  <h3 className="font-bold text-base text-white font-heading">
-                    Booster Batch
-                  </h3>
-                  <p className="text-xs text-gray-300 mt-1">
-                    180 Questions • Full Length NEET Mock Test
-                  </p>
-                </div>
-                <div className="mt-4">
-                  <a
-                    href={cbtBoosterUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-1.5 py-2 px-3 bg-rose-500 hover:bg-rose-400 text-white text-xs font-bold rounded-lg transition-colors"
-                  >
-                    <span>Start Exam</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
-                </div>
+              <div className="flex items-start gap-2.5 text-gray-200">
+                <Monitor className="w-4 h-4 text-yellow-400 shrink-0 mt-0.5" />
+                <span>Exact replica of NTA Exam Interface & Question Palette</span>
+              </div>
+              <div className="flex items-start gap-2.5 text-gray-200">
+                <Award className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                <span>Instant AIR Ranking, Percentile & Detailed Scorecard</span>
+              </div>
+              <div className="flex items-start gap-2.5 text-gray-200">
+                <Globe className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                <span>Instant access on PC, Laptop & Mobile browsers without installation</span>
               </div>
             </div>
           </div>
@@ -167,7 +123,7 @@ export default function TestSeriesHubPage() {
               </div>
               <div className="pt-4">
                 <a
-                  href={cbtMainUrl}
+                  href={cbtWebPortalUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1C1CA5] hover:underline"

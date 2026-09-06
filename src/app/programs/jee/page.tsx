@@ -294,20 +294,9 @@ export default async function JEEPage() {
                 </div>
               </div>
 
-              <div className="space-y-2.5">
-                <Link href="/apply?course=navigator" className="w-full block text-center py-3 rounded-lg bg-[var(--gold)] text-[var(--navy)] font-bold hover:bg-yellow-400 transition-colors">
-                  Enquire About NAVIGATOR
-                </Link>
-                <a 
-                  href="https://miitjee-mobile.vercel.app/exam/NAVIGTR1" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="w-full flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white/10 hover:bg-white/20 text-yellow-300 hover:text-white text-xs font-semibold transition-colors border border-yellow-400/30"
-                >
-                  <span>Launch Navigator CBT Exam (75 Qs)</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
-                </a>
-              </div>
+              <Link href="/apply?course=navigator" className="w-full text-center py-3 rounded-lg bg-[var(--gold)] text-[var(--navy)] font-bold hover:bg-yellow-400 transition-colors">
+                Enquire About NAVIGATOR
+              </Link>
             </div>
 
             {/* PROPELLER */}
