@@ -17,7 +17,9 @@ import {
 } from "lucide-react";
 
 export default function CbtSoftwareSection() {
-  const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app/MainTabs/Home";
+  const cbtMainUrl = "https://miitjee-mobile.vercel.app";
+  const cbtNavigatorUrl = "https://miitjee-mobile.vercel.app/exam/NAVIGTR1";
+  const cbtBoosterUrl = "https://miitjee-mobile.vercel.app/exam/BOOSTER1";
 
   const features = [
     {
@@ -81,7 +83,7 @@ export default function CbtSoftwareSection() {
             className="inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-yellow-400/20 to-amber-500/20 border border-yellow-400/40 text-[#FEFD12] rounded-full text-xs md:text-sm font-bold uppercase tracking-wider mb-6 shadow-lg shadow-yellow-500/10"
           >
             <Sparkles className="w-4 h-4 text-[#FEFD12] animate-pulse" />
-            <span>MIITJEE Digital • CBT Test Series (Live 2nd August 2026)</span>
+            <span>MIITJEE Digital • Live CBT Test Series</span>
           </motion.div>
 
           <motion.h2 
@@ -105,7 +107,7 @@ export default function CbtSoftwareSection() {
             className="text-gray-300 text-base md:text-lg leading-relaxed font-sans"
           >
             Prepare for JEE Main, JEE Advanced & NEET on the exact NTA computer-based testing interface. 
-            Access the official web version directly on any browser to participate in the CBT test series starting today, <strong className="text-white">2nd August 2026</strong>.
+            Access the official web portal or launch your batch test directly on any browser.
           </motion.p>
         </div>
 
@@ -121,40 +123,40 @@ export default function CbtSoftwareSection() {
             className="lg:col-span-6 space-y-8"
           >
             {/* Access Container */}
-            <div className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl p-8 shadow-2xl space-y-6">
+            <div className="bg-white/5 border border-white/10 backdrop-blur-xl rounded-3xl p-6 sm:p-8 shadow-2xl space-y-6">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div>
-                  <h3 className="text-xl font-bold font-heading text-white">Live CBT Web Portal</h3>
+                  <h3 className="text-xl font-bold font-heading text-white">Live CBT Portal & Exam Batches</h3>
                   <p className="text-sm text-gray-400 font-sans">No installation required — Start test directly in your browser</p>
                 </div>
-                <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full flex items-center gap-1.5">
+                <span className="px-3 py-1 bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-xs font-bold rounded-full flex items-center gap-1.5 shrink-0">
                   <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                  Live Web Version
+                  Live Portal
                 </span>
               </div>
 
-              {/* Action Button: Click here to join miitjee cbt */}
+              {/* Main Action Button: Click here to join miitjee cbt */}
               <div>
                 <a
-                  href={cbtWebPortalUrl}
+                  href={cbtMainUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group relative flex items-center justify-between p-6 bg-gradient-to-r from-[#1C1CA5] via-[#2424b8] to-[#121278] hover:from-[#2626c9] hover:via-[#3232cf] hover:to-[#18189c] text-white rounded-2xl transition-all duration-300 shadow-xl border border-blue-400/40 hover:border-yellow-400/60 hover:scale-[1.02] active:scale-[0.98]"
+                  className="group relative flex items-center justify-between p-5 sm:p-6 bg-gradient-to-r from-[#1C1CA5] via-[#2424b8] to-[#121278] hover:from-[#2626c9] hover:via-[#3232cf] hover:to-[#18189c] text-white rounded-2xl transition-all duration-300 shadow-xl border border-blue-400/40 hover:border-yellow-400/60 hover:scale-[1.02] active:scale-[0.98]"
                 >
                   <div className="flex items-center gap-4">
-                    <div className="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-all shadow-inner shrink-0">
-                      <Globe className="w-7 h-7" />
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-white/10 flex items-center justify-center group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-all shadow-inner shrink-0">
+                      <Globe className="w-6 h-6 sm:w-7 sm:h-7" />
                     </div>
                     <div>
                       <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FEFD12] uppercase tracking-wider mb-1">
                         <Sparkles className="w-3.5 h-3.5" />
-                        Online Exam Portal
+                        Main Web Portal
                       </div>
-                      <div className="font-extrabold text-lg sm:text-xl font-heading text-white group-hover:text-yellow-200 transition-colors">
+                      <div className="font-extrabold text-base sm:text-xl font-heading text-white group-hover:text-yellow-200 transition-colors">
                         Click Here to Join MIITJEE CBT
                       </div>
                       <div className="text-xs text-blue-200 mt-1 flex items-center gap-1.5">
-                        <span>Desktop PC</span> • <span>Laptop</span> • <span>Mobile Browser</span>
+                        <span>Desktop PC</span> • <span>Laptop</span> • <span>Mobile</span>
                       </div>
                     </div>
                   </div>
@@ -164,6 +166,70 @@ export default function CbtSoftwareSection() {
                 </a>
               </div>
 
+              {/* Direct Batch Test Links */}
+              <div className="space-y-3 pt-2">
+                <div className="flex items-center justify-between text-xs font-bold text-gray-300 uppercase tracking-wider">
+                  <span>Direct Batch Test Access</span>
+                  <span className="text-yellow-400 font-semibold text-[11px] lowercase">1-click launch</span>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  {/* Navigator Batch (75 Qs) */}
+                  <a
+                    href={cbtNavigatorUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group relative p-4 rounded-xl bg-gradient-to-br from-amber-500/15 via-yellow-500/10 to-transparent border border-yellow-400/40 hover:border-yellow-400 hover:bg-yellow-400/20 transition-all flex flex-col justify-between shadow-lg"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-1.5">
+                        <span className="px-2 py-0.5 rounded bg-yellow-400 text-black text-[10px] font-black uppercase">
+                          JEE (75 Qs)
+                        </span>
+                        <ExternalLink className="w-3.5 h-3.5 text-yellow-300 group-hover:translate-x-0.5 transition-transform" />
+                      </div>
+                      <h4 className="font-bold text-sm text-white font-heading group-hover:text-yellow-200">
+                        Navigator Batch
+                      </h4>
+                      <p className="text-[11px] text-gray-300 mt-0.5">
+                        Full Length 75 Questions JEE Mock Exam
+                      </p>
+                    </div>
+                    <div className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-yellow-300 group-hover:text-yellow-200">
+                      <span>Start Navigator Test</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </div>
+                  </a>
+
+                  {/* Booster Batch (180 Qs) */}
+                  <a
+                    href={cbtBoosterUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group relative p-4 rounded-xl bg-gradient-to-br from-red-500/15 via-rose-500/10 to-transparent border border-red-400/40 hover:border-red-400 hover:bg-red-400/20 transition-all flex flex-col justify-between shadow-lg"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between mb-1.5">
+                        <span className="px-2 py-0.5 rounded bg-rose-500 text-white text-[10px] font-black uppercase">
+                          NEET (180 Qs)
+                        </span>
+                        <ExternalLink className="w-3.5 h-3.5 text-rose-300 group-hover:translate-x-0.5 transition-transform" />
+                      </div>
+                      <h4 className="font-bold text-sm text-white font-heading group-hover:text-rose-200">
+                        Booster Batch
+                      </h4>
+                      <p className="text-[11px] text-gray-300 mt-0.5">
+                        Full Length 180 Questions NEET Mock Exam
+                      </p>
+                    </div>
+                    <div className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-rose-300 group-hover:text-rose-200">
+                      <span>Start Booster Test</span>
+                      <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+                    </div>
+                  </a>
+                </div>
+              </div>
+
               {/* Access Instructions */}
               <div className="pt-2 text-xs text-gray-400 font-sans space-y-2 border-t border-white/5">
                 <div className="flex items-center gap-2 text-gray-300 font-semibold">
@@ -171,9 +237,9 @@ export default function CbtSoftwareSection() {
                   <span>How to Join CBT:</span>
                 </div>
                 <ol className="list-decimal list-inside space-y-1.5 pl-1 text-gray-400">
-                  <li>Click on <strong className="text-white">"Click Here to Join MIITJEE CBT"</strong> button above.</li>
-                  <li>Log in using your registered <strong className="text-[#FEFD12]">MIITJEE Student ID & Password</strong>.</li>
-                  <li>Select your test and start practicing in real-time NTA exam simulator mode.</li>
+                  <li>Click on <strong className="text-white">Navigator Batch (75 Qs)</strong> or <strong className="text-white">Booster Batch (180 Qs)</strong> to launch your exam directly.</li>
+                  <li>Or click <strong className="text-white">"Click Here to Join MIITJEE CBT"</strong> for the main portal.</li>
+                  <li>Log in using your registered <strong className="text-[#FEFD12]">Student ID & Password</strong> and start testing in real NTA mode.</li>
                 </ol>
               </div>
             </div>
@@ -294,7 +360,7 @@ export default function CbtSoftwareSection() {
                   <span>Start testing now in your browser!</span>
                 </div>
                 <a 
-                  href={cbtWebPortalUrl} 
+                  href={cbtMainUrl} 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-3.5 py-1.5 bg-yellow-400 text-black font-bold font-heading rounded-lg hover:bg-yellow-300 transition-colors text-[11px] flex items-center gap-1 shadow-md"

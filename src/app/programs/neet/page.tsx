@@ -2,7 +2,7 @@ import { createClient } from '@/lib/supabase/server';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Stethoscope, Beaker, ArrowRight, CheckCircle2, Phone, Award, Trophy, Star, Activity, Download } from 'lucide-react';
+import { Stethoscope, Beaker, ArrowRight, CheckCircle2, Phone, Award, Trophy, Star, Activity, Download, ExternalLink } from 'lucide-react';
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -337,9 +337,20 @@ export default async function NEETPage() {
                 </div>
               </div>
 
-              <Link href="/apply?course=booster" className="w-full text-center py-3 rounded-lg border border-[var(--red)] text-[var(--red)] font-bold hover:bg-[var(--red)] hover:text-white transition-colors">
-                Enquire About BOOSTER
-              </Link>
+              <div className="space-y-2.5">
+                <Link href="/apply?course=booster" className="w-full block text-center py-3 rounded-lg border border-[var(--red)] text-[var(--red)] font-bold hover:bg-[var(--red)] hover:text-white transition-colors">
+                  Enquire About BOOSTER
+                </Link>
+                <a 
+                  href="https://miitjee-mobile.vercel.app/exam/BOOSTER1" 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  className="w-full flex items-center justify-center gap-1.5 py-2 px-3 rounded-lg bg-white/10 hover:bg-white/20 text-rose-300 hover:text-white text-xs font-semibold transition-colors border border-rose-400/30"
+                >
+                  <span>Launch Booster CBT Exam (180 Qs)</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
 
           </div>

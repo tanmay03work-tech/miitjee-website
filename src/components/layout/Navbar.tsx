@@ -177,9 +177,13 @@ function DropdownItem({
     );
   }
 
+  const isExternal = child.href.startsWith("http");
+
   return (
     <Link
       href={child.href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
       onClick={onClick}
       className={`flex items-start gap-3 px-3 py-2.5 rounded-lg transition-colors group ${
         isActive
@@ -316,9 +320,13 @@ function MobileChildLink({
     );
   }
 
+  const isExternal = child.href.startsWith("http");
+
   return (
     <Link
       href={child.href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
       onClick={onClose}
       className={`flex items-center gap-3 px-6 py-3 transition-colors ${
         isActive
