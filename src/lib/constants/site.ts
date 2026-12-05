@@ -118,6 +118,13 @@ export const NAV_ITEMS: NavItem[] = [
         badge: "Live",
       },
       {
+        label: "MIITJEE CBT Desktop App",
+        href: "/cbt/MIITJEE-CBT-Setup.exe",
+        icon: "🖥️",
+        description: "Download Windows installer (.exe)",
+        badge: "PC",
+      },
+      {
         label: "NEET Mock Papers (Free PDF)",
         href: "/test-series/neet",
         icon: "📄",

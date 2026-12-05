@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, Sparkles, ArrowRight, CheckCircle2, Globe, ExternalLink } from "lucide-react";
+import { X, Sparkles, ArrowRight, CheckCircle2, Globe, ExternalLink, Download } from "lucide-react";
 
 export default function CbtPopupModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -32,6 +32,7 @@ export default function CbtPopupModal() {
   };
 
   const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app";
+  const cbtDesktopAppUrl = "/cbt/MIITJEE-CBT-Setup.exe";
 
   return (
     <AnimatePresence>
@@ -118,6 +119,16 @@ export default function CbtPopupModal() {
                 <Globe className="w-5 h-5 text-slate-950 shrink-0" />
                 <span>Click Here to Join MIITJEE CBT</span>
                 <ExternalLink className="w-4 h-4 text-slate-950 shrink-0 ml-0.5" />
+              </a>
+
+              {/* Desktop App Download */}
+              <a
+                href={cbtDesktopAppUrl}
+                download
+                className="w-full flex items-center justify-center gap-2.5 px-6 py-3 bg-white/10 hover:bg-white/15 border border-yellow-400/40 hover:border-yellow-400 text-white text-sm font-bold font-heading rounded-2xl transition-all"
+              >
+                <Download className="w-4 h-4 text-[#FEFD12] shrink-0" />
+                <span>Download Desktop App (Windows)</span>
               </a>
 
               {/* View Section CTA */}

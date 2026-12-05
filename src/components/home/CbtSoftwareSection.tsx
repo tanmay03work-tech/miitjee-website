@@ -13,11 +13,13 @@ import {
   Zap, 
   Laptop,
   ArrowRight,
-  ExternalLink
+  ExternalLink,
+  Download
 } from "lucide-react";
 
 export default function CbtSoftwareSection() {
   const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app";
+  const cbtDesktopAppUrl = "/cbt/MIITJEE-CBT-Setup.exe";
 
   const features = [
     {
@@ -164,6 +166,36 @@ export default function CbtSoftwareSection() {
                 </a>
               </div>
 
+              {/* Desktop App Download (Windows) */}
+              <div>
+                <a
+                  href={cbtDesktopAppUrl}
+                  download
+                  className="group relative flex items-center justify-between p-5 sm:p-6 bg-white/5 hover:bg-white/10 text-white rounded-2xl transition-all duration-300 shadow-xl border border-yellow-400/40 hover:border-yellow-400 hover:scale-[1.02] active:scale-[0.98]"
+                >
+                  <div className="flex items-center gap-4">
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-yellow-400/15 text-[#FEFD12] flex items-center justify-center group-hover:bg-[#FEFD12] group-hover:text-[#0A1128] transition-all shadow-inner shrink-0">
+                      <Laptop className="w-6 h-6 sm:w-7 sm:h-7" />
+                    </div>
+                    <div>
+                      <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#FEFD12] uppercase tracking-wider mb-1">
+                        <Monitor className="w-3.5 h-3.5" />
+                        Desktop App (Windows)
+                      </div>
+                      <div className="font-extrabold text-base sm:text-xl font-heading text-white group-hover:text-yellow-200 transition-colors">
+                        Download MIITJEE CBT for PC
+                      </div>
+                      <div className="text-xs text-gray-400 mt-1">
+                        Windows 10 / 11 • .exe installer • ~80 MB
+                      </div>
+                    </div>
+                  </div>
+                  <div className="hidden sm:flex w-10 h-10 rounded-xl bg-white/10 items-center justify-center group-hover:bg-yellow-400 group-hover:text-black transition-all shrink-0">
+                    <Download className="w-5 h-5" />
+                  </div>
+                </a>
+              </div>
+
               {/* Access Instructions */}
               <div className="pt-2 text-xs text-gray-400 font-sans space-y-2 border-t border-white/5">
                 <div className="flex items-center gap-2 text-gray-300 font-semibold">
@@ -171,7 +203,7 @@ export default function CbtSoftwareSection() {
                   <span>How to Join CBT:</span>
                 </div>
                 <ol className="list-decimal list-inside space-y-1.5 pl-1 text-gray-400">
-                  <li>Click on <strong className="text-white">"Click Here to Join MIITJEE CBT"</strong> button above.</li>
+                  <li>Click on <strong className="text-white">"Click Here to Join MIITJEE CBT"</strong> for the web portal, or download the <strong className="text-white">Desktop App</strong> for Windows PC.</li>
                   <li>Log in using your registered <strong className="text-[#FEFD12]">MIITJEE Student ID & Password</strong>.</li>
                   <li>Select your test and start practicing in real-time NTA exam simulator mode.</li>
                 </ol>

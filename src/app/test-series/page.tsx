@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Sparkles, Globe, ExternalLink, ArrowRight, BookOpen, Monitor, Award } from 'lucide-react';
+import { Sparkles, Globe, ExternalLink, ArrowRight, BookOpen, Monitor, Award, Download } from 'lucide-react';
 
 export const metadata = {
   title: 'Test Series & CBT Portal | MIITJEE',
@@ -8,6 +8,7 @@ export const metadata = {
 
 export default function TestSeriesHubPage() {
   const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app";
+  const cbtDesktopAppUrl = "/cbt/MIITJEE-CBT-Setup.exe";
 
   return (
     <div className="min-h-screen bg-slate-50 py-16 px-4 sm:px-6 lg:px-8">
@@ -48,7 +49,7 @@ export default function TestSeriesHubPage() {
                 Take timed Computer-Based Tests designed exactly like real NTA JEE Main, JEE Advanced and NEET examinations. Get instant All India Rank (AIR), deep subject analytics, and time analysis.
               </p>
               
-              <div className="pt-3">
+              <div className="pt-3 flex flex-wrap gap-3">
                 <a
                   href={cbtWebPortalUrl}
                   target="_blank"
@@ -58,6 +59,14 @@ export default function TestSeriesHubPage() {
                   <Globe className="w-5 h-5 text-slate-950" />
                   <span>Launch MIITJEE CBT Portal</span>
                   <ExternalLink className="w-4 h-4 text-slate-950 ml-1" />
+                </a>
+                <a
+                  href={cbtDesktopAppUrl}
+                  download
+                  className="inline-flex items-center gap-2.5 px-7 py-4 bg-white/10 hover:bg-white/15 border border-yellow-400/40 hover:border-yellow-400 text-white font-bold font-heading text-base rounded-2xl transition-all hover:scale-[1.02]"
+                >
+                  <Download className="w-5 h-5 text-[#FEFD12]" />
+                  <span>Download Desktop App (Windows)</span>
                 </a>
               </div>
             </div>
