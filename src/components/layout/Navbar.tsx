@@ -402,8 +402,8 @@ export default function Navbar() {
             className="flex items-center gap-2 shrink-0"
           >
             <Image
-              src="/logo.svg"
-              alt="MIITJEE Logo"
+              src="/logo.png"
+              alt="MIITJEE — JEE & NEET Coaching in Jamshedpur"
               width={180}
               height={54}
               className={`w-auto object-contain transition-all duration-300 ${scrolled ? 'h-10' : 'h-12'}`}

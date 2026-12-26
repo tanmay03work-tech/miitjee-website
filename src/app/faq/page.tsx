@@ -1,12 +1,16 @@
+import type { Metadata } from "next";
+import { pageMeta, JsonLd, faqJsonLd } from "@/lib/seo";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "@/components/ui/accordion";
 import { MessageCircle } from "lucide-react";
 import Link from "next/link";
 import PageHero from "@/components/ui/PageHero";
 
-export const metadata = {
-  title: "Frequently Asked Questions | MIITJEE Classes",
-  description: "Find answers to the most common questions about MIITJEE admissions, fees, batches, and programs.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "FAQs — Admission, Fees, Batches & Tests",
+  description:
+    "Answers to common questions about MIITJEE Jamshedpur: admission process, MANTHAN scholarship test, batch timings, fees, study material and tests.",
+  path: "/faq",
+});
 
 const FAQ_DATA = [
   {
@@ -98,6 +102,7 @@ const FAQ_DATA = [
 export default function FAQPage() {
   return (
     <div className="min-h-screen bg-gray-50 pt-24 pb-16">
+      <JsonLd data={faqJsonLd(FAQ_DATA.flatMap((c) => c.items))} />
       {/* Header */}
       <PageHero
         title="Frequently Asked"

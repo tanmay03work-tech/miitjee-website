@@ -1,13 +1,17 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, UserCircle2, Star } from "lucide-react";
 import YearFilter from "../YearFilter";
 
-export const metadata = {
-  title: "NEET Results | MIITJEE Classes — Patna",
-  description: "Explore the outstanding NEET results achieved by MIITJEE students.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "NEET Results",
+  description:
+    "Year-wise NEET results of MIITJEE Jamshedpur students, including medical college selections and city toppers.",
+  path: "/results/neet",
+});
 
 export default async function NEETResultsPage({
   searchParams,

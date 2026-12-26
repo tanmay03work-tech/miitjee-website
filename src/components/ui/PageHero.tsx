@@ -1,6 +1,5 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { ReactNode } from "react";
 
 interface PageHeroProps {
@@ -24,11 +23,7 @@ export default function PageHero({ title, highlight, description, children }: Pa
         {/* Optional breadcrumb / children slot */}
         {children && <div className="mb-6">{children}</div>}
 
-        <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
-          className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-5 leading-tight"
+        <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-5 leading-tight"
         >
           {title}
           {highlight && (
@@ -37,17 +32,13 @@ export default function PageHero({ title, highlight, description, children }: Pa
               <span className="text-[#FEFD12]">{highlight}</span>
             </>
           )}
-        </motion.h1>
+        </h1>
 
         {description && (
-          <motion.p
-            initial={{ opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.12, ease: [0.25, 0.46, 0.45, 0.94] }}
-            className="text-lg md:text-xl text-blue-100/90 max-w-2xl leading-relaxed"
+          <p className="text-lg md:text-xl text-blue-100/90 max-w-2xl leading-relaxed"
           >
             {description}
-          </motion.p>
+          </p>
         )}
       </div>
 

@@ -1,14 +1,19 @@
+import { pageMeta } from "@/lib/seo";
 import { Metadata } from "next";
 
+const base = pageMeta({
+  title: "JEE, NEET & Foundation Courses in Jamshedpur",
+  description:
+    "Explore MIITJEE courses in Jamshedpur: 2-year and 1-year IIT-JEE programs, NEET programs, 12th-pass batches and Foundation (Class 7–10) courses.",
+  path: "/programs",
+});
+
+// Keep the "| MIITJEE" suffix for child pages (/programs/jee etc.)
 export const metadata: Metadata = {
-  title: "Programs | MIITJEE Classes — Best JEE NEET Coaching Patna",
-  description: "Discover MIITJEE's structured and comprehensive courses designed to help you achieve top ranks in JEE Main, JEE Advanced, NEET, and Foundation programs.",
-  openGraph: {
-    title: "Programs | MIITJEE Classes",
-    description: "Discover our structured and comprehensive courses designed to help you achieve top ranks.",
-    type: "website",
-    url: "https://miitjee.com/programs",
-    images: [{ url: "/og-image.jpg" }],
+  ...base,
+  title: {
+    default: "JEE, NEET & Foundation Courses in Jamshedpur | MIITJEE",
+    template: "%s | MIITJEE",
   },
 };
 

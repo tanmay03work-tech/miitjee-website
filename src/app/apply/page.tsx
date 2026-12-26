@@ -1,9 +1,13 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import AdmissionForm from "@/components/home/AdmissionForm";
 
-export const metadata = {
-  title: "Apply Now | MIITJEE Classes",
-  description: "Take the first step towards a bright future. Apply for admission to MIITJEE's JEE, NEET, and Foundation programs.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Admission Open — JEE, NEET & Foundation Batches in Jamshedpur",
+  description:
+    "Apply for admission to MIITJEE JEE, NEET and Foundation batches in Jamshedpur (Sakchi, Bistupur, Sundarnagar, Baridih). Book free counselling today.",
+  path: "/apply",
+});
 
 export default function ApplyPage() {
   return (

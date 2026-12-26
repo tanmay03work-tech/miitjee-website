@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import * as motion from "framer-motion/client";
 import { Quote } from "lucide-react";
 
-export const metadata = {
-  title: "Success Stories | MIITJEE Classes",
-  description: "Read the success stories and testimonials of our top-ranking students at MIITJEE Classes.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Success Stories — JEE & NEET Toppers from Jamshedpur",
+  description:
+    "Read success stories of MIITJEE students from Jamshedpur who cracked JEE Main, JEE Advanced and NEET.",
+  path: "/about/success-stories",
+});
 
 const STORIES = [
   {

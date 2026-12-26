@@ -109,6 +109,8 @@ export function FeaturedReelsSection({ reels }: FeaturedReelsProps) {
                   <div className="relative w-full h-[650px] bg-gray-50 flex items-center justify-center">
                     <iframe
                       src={embedUrl}
+                      title="MIITJEE Instagram reel"
+                      loading="lazy"
                       className="w-full h-full border-0"
                       scrolling="no"
                       allow="encrypted-media"

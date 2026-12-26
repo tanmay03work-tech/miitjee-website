@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { RegisterForm } from '@/components/test-series/RegisterForm';
 import { CheckCircle2 } from 'lucide-react';
 
-export const metadata = {
-  title: 'Register for Free NEET Mock Papers | MIITJEE',
-  description: 'Fill your details to get instant access to free NEET mock test papers.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "Register for Free NEET Mock Papers",
+  description:
+    "Register to get instant access to free NEET mock test papers from MIITJEE Jamshedpur.",
+  path: "/test-series/neet/register",
+});
 
 export default function RegisterPage() {
   return (

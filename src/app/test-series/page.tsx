@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from 'next/link';
 import { Sparkles, Globe, ExternalLink, ArrowRight, BookOpen, Monitor, Award, Download } from 'lucide-react';
 
-export const metadata = {
-  title: 'Test Series & CBT Portal | MIITJEE',
-  description: 'Join the MIITJEE Online CBT Portal and Mock Test Series for JEE and NEET preparation.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "JEE & NEET Test Series and Online CBT Portal",
+  description:
+    "Practise JEE & NEET on the MIITJEE online CBT portal with an NTA-style interface, or download the Windows desktop app. Free NEET mock papers too.",
+  path: "/test-series",
+});
 
 export default function TestSeriesHubPage() {
   const cbtWebPortalUrl = "https://miitjee-mobile.vercel.app";

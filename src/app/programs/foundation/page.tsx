@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import { createClient } from '@/lib/supabase/server';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import Image from 'next/image';
@@ -5,10 +6,12 @@ import Link from 'next/link';
 import { GraduationCap, Trophy, Target, ArrowRight, CheckCircle2, Phone, Star, Award, Code, BookOpen } from 'lucide-react';
 import { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'Foundation Courses (Class 7-10) | MIITJEE',
-  description: 'Early preparation for NTSE, Olympiads, and a strong foundation for future JEE/NEET aspirants. Join MIITJEE Foundation classes today.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "Foundation Coaching (Class 7–10) in Jamshedpur — Olympiad & NTSE",
+  description:
+    "Foundation classes for Class 7–10 in Jamshedpur: strong basics in Maths & Science, Olympiad and NTSE preparation, and an early start for JEE & NEET.",
+  path: "/programs/foundation",
+});
 
 export default async function FoundationPage() {
   const supabase = await createClient();

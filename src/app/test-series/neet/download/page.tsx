@@ -1,12 +1,17 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { DownloadCard } from '@/components/test-series/DownloadCard';
 import { NEET_MOCK_PAPERS } from '@/lib/constants/mock-papers';
 import { MessageCircle } from 'lucide-react';
 import Link from 'next/link';
 
-export const metadata = {
-  title: 'Download NEET Mock Papers | MIITJEE',
-  description: 'Download your free NEET mock test papers here.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "Download NEET Mock Papers",
+  description:
+    "Download your free NEET mock test papers.",
+  path: "/test-series/neet/download",
+  noindex: true,
+});
 
 export default function DownloadPage() {
   return (

@@ -1,9 +1,13 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { Phone, ExternalLink } from "lucide-react";
 
-export const metadata = {
-  title: "Our Branches | MIITJEE Classes",
-  description: "Find a MIITJEE classroom center near you. We have multiple branches across the city for your convenience.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Our Centres in Jamshedpur (Sakchi, Bistupur) & Ranchi",
+  description:
+    "Find your nearest MIITJEE centre: Sakchi (main, near Golchakkar), Bistupur, Sundarnagar and Baridih in Jamshedpur, and Lalpur in Ranchi. Address, phone and map.",
+  path: "/branches",
+});
 
 const BRANCHES = [
   {

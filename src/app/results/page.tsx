@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Trophy, Star } from "lucide-react";
@@ -5,10 +7,12 @@ import { createClient } from "@/lib/supabase/server";
 import { ResultImageGrid } from "@/components/results/ResultImageGrid";
 import { AllTimeHallOfFame } from "@/components/home/AllTimeHallOfFame";
 
-export const metadata = {
-  title: "Results & Selections | MIITJEE Classes",
-  description: "Explore the outstanding results of MIITJEE students in JEE Main, JEE Advanced, and NEET examinations.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "JEE & NEET Results — City Toppers from Jamshedpur",
+  description:
+    "MIITJEE results: JEE Main 2026 2nd rank city topper, NEET 2025 1st rank city topper and hundreds of JEE & NEET selections from Jamshedpur.",
+  path: "/results",
+});
 
 export default async function ResultsHubPage() {
   const supabase = await createClient();

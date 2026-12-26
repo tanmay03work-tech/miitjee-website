@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import * as motion from "framer-motion/client";
 import { CheckCircle2, Building2, TrendingUp, Target } from "lucide-react";
 
-export const metadata = {
-  title: "Franchise Opportunities | MIITJEE Classes",
-  description: "Explore franchise opportunities with MIITJEE Classes and join our network of successful educational centres.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Franchise Opportunities",
+  description:
+    "Partner with MIITJEE, a JEE & NEET coaching brand from Jamshedpur since 2001. Explore franchise opportunities and the support we provide.",
+  path: "/about/franchise-opportunities",
+});
 
 const STRENGTHS = [
   "Interactive Teaching Approach",

@@ -1,11 +1,15 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import * as motion from "framer-motion/client";
 import { BookOpen } from "lucide-react";
 
-export const metadata = {
-  title: "Director's Message | MIITJEE Classes",
-  description: "Message from the Directors of MIITJEE Classes. A Force to Reckon with.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Director's Message",
+  description:
+    "A message from the directors of MIITJEE, Jamshedpur's JEE & NEET coaching institute since 2001.",
+  path: "/about/director-message",
+});
 
 const DIRECTORS = [
   {

@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import * as motion from "framer-motion/client";
 
-export const metadata = {
-  title: "Our Faculty | MIITJEE Classes",
-  description: "Meet our highly qualified and experienced faculty members who guide students to success.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Expert JEE & NEET Faculty in Jamshedpur",
+  description:
+    "Meet the experienced Physics, Chemistry, Maths and Biology faculty at MIITJEE Jamshedpur who mentor JEE Main, JEE Advanced and NEET aspirants.",
+  path: "/about/faculty",
+});
 
 export default function FacultyPage() {
   return (

@@ -1,13 +1,15 @@
+import { pageMeta } from "@/lib/seo";
 import { Metadata } from "next";
 import CountdownTimer from "@/components/scholarship/CountdownTimer";
 import InterestForm from "@/components/scholarship/InterestForm";
 import { CheckCircle2, ArrowDown } from "lucide-react";
 
-export const metadata: Metadata = {
-  title: "MANTHAN 2026 — Win 100% Scholarship | MIITJEE Classes",
+export const metadata: Metadata = pageMeta({
+  title: "MANTHAN 2026 — Scholarship Test for JEE & NEET Coaching",
   description:
-    "MIITJEE MANTHAN 2026 scholarship exam is coming soon. Register your interest to get notified when India's best coaching scholarship exam goes live.",
-};
+    "MIITJEE MANTHAN 2026: scholarship cum admission test for JEE, NEET and Foundation batches in Jamshedpur. Win up to 100% scholarship. Register your interest.",
+  path: "/scholarship",
+});
 
 const tiers = [
   { range: "90–100%", scholarship: "100%", percent: 100 },

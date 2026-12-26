@@ -88,8 +88,8 @@ export default function Footer() {
           <div className="lg:col-span-3">
             <Link href="/" className="inline-block mb-4">
               <Image
-                src="/logo.svg"
-                alt="MIITJEE Logo"
+                src="/logo.png"
+                alt="MIITJEE — JEE & NEET Coaching in Jamshedpur"
                 width={200}
                 height={60}
                 className="h-14 w-auto object-contain"

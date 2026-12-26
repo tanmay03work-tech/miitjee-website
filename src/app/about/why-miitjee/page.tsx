@@ -1,11 +1,15 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Image from "next/image";
 import * as motion from "framer-motion/client";
 import WinningFormulae from "@/components/about/WinningFormulae";
 
-export const metadata = {
-  title: "Why MIITJEE | MIITJEE Classes",
-  description: "Discover why MIITJEE Classes is the best choice for JEE and NEET preparation. We see 4 likely destinations for you.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Why Choose MIITJEE for JEE & NEET Coaching in Jamshedpur",
+  description:
+    "Why Jamshedpur parents choose MIITJEE: 25+ years of experience, expert faculty, small batches, regular testing and proven JEE & NEET results.",
+  path: "/about/why-miitjee",
+});
 
 const IITS = [
   {

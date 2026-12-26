@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import { createClient } from '@/lib/supabase/server';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import Image from 'next/image';
@@ -5,10 +6,12 @@ import Link from 'next/link';
 import { BookOpen, Target, Brain, ArrowRight, CheckCircle2, Phone, Award, Trophy, Star, ExternalLink } from 'lucide-react';
 import { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'JEE Main & Advanced Coaching | MIITJEE',
-  description: 'Comprehensive JEE preparation at MIITJEE. Learn from expert faculty, get regular mock tests, and join our successful alumni network.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "IIT JEE Main & Advanced Coaching in Jamshedpur",
+  description:
+    "Join IIT-JEE Main & Advanced coaching at MIITJEE Jamshedpur: 2-year & 1-year classroom programs, expert faculty, regular mock tests and proven city-topper results.",
+  path: "/programs/jee",
+});
 
 export default async function JEEPage() {
   const supabase = await createClient();

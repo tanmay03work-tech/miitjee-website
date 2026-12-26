@@ -1,11 +1,15 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from 'next/link';
 import { NEET_MOCK_PAPERS } from '@/lib/constants/mock-papers';
 import { MockPaperCard } from '@/components/test-series/MockPaperCard';
 
-export const metadata = {
-  title: 'Free NEET Mock Test Papers | MIITJEE',
-  description: 'Download free NEET mock test papers prepared by expert MIITJEE faculty.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "Free NEET Mock Test Papers with Answer Keys",
+  description:
+    "Download free NEET mock test papers with answer keys, prepared by MIITJEE Jamshedpur faculty.",
+  path: "/test-series/neet",
+});
 
 export default function NeetLandingPage() {
   const featurePills = [

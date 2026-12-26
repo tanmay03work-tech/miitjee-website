@@ -1,10 +1,14 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
 import GalleryClient from "./gallery-client";
 
-export const metadata = {
-  title: "Gallery | MIITJEE Classes",
-  description: "Take a glimpse into the vibrant campus life, classrooms, and events at MIITJEE.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Campus & Events Gallery",
+  description:
+    "Photos of MIITJEE Jamshedpur classrooms, events, result celebrations and student life.",
+  path: "/gallery",
+});
 
 export default async function GalleryPage() {
   const supabase = await createClient();

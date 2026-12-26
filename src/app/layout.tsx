@@ -7,6 +7,8 @@ import AnnouncementBar from "@/components/layout/AnnouncementBar";
 import MobileStickyCTA from "@/components/layout/MobileStickyCTA";
 import { Analytics } from "@vercel/analytics/react";
 import { createClient } from "@/lib/supabase/server";
+import { SITE_URL } from "@/lib/constants/site";
+import { JsonLd, organizationJsonLd } from "@/lib/seo";
 import "./globals.css";
 
 // ─────────────────────────────────────────
@@ -29,33 +31,51 @@ const montserrat = Montserrat({
 // SEO Metadata
 // ─────────────────────────────────────────
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "MIITJEE — Jharkhand's #1 JEE & NEET Coaching Institute",
+    default: "Best JEE & NEET Coaching in Jamshedpur | MIITJEE — Since 2001",
     template: "%s | MIITJEE",
   },
   description:
-    "MIITJEE is Jharkhand's leading coaching institute for JEE Main, JEE Advanced, NEET, and Foundation programmes (Class 6–12). Expert IITian faculty, proven results, and personalised mentoring. Centres in Jamshedpur and Ranchi.",
+    "MIITJEE is Jamshedpur's trusted IIT-JEE & NEET coaching institute since 2001. JEE Main, JEE Advanced, NEET & Foundation (Class 7–10) batches at Sakchi, Bistupur, Sundarnagar & Baridih. Book free counselling: 89060 00160.",
+  applicationName: "MIITJEE",
   keywords: [
+    "best JEE coaching in Jamshedpur",
+    "best NEET coaching in Jamshedpur",
+    "IIT JEE coaching Jamshedpur",
+    "NEET coaching Jamshedpur",
+    "JEE NEET coaching institute Jamshedpur",
+    "coaching in Sakchi Jamshedpur",
+    "foundation coaching Jamshedpur",
     "MIITJEE",
-    "JEE coaching Jamshedpur",
-    "NEET coaching Jharkhand",
-    "IIT JEE preparation",
-    "NEET preparation Ranchi",
-    "foundation coaching",
-    "best coaching institute Jharkhand",
+    "MIITJEE Jamshedpur",
+    "JEE coaching Ranchi",
   ],
   openGraph: {
-    title: "MIITJEE — Jharkhand's #1 JEE & NEET Coaching Institute",
+    title: "Best JEE & NEET Coaching in Jamshedpur | MIITJEE — Since 2001",
     description:
-      "Expert IITian faculty, proven results, personalised mentoring. Join 10,000+ students who cracked JEE & NEET with MIITJEE.",
+      "IIT-JEE & NEET coaching in Jamshedpur since 2001. Expert faculty, small batches, regular tests & proven city-topper results. Centres in Sakchi, Bistupur, Sundarnagar, Baridih & Ranchi.",
+    url: "/",
     type: "website",
     locale: "en_IN",
     siteName: "MIITJEE",
   },
+  twitter: {
+    card: "summary_large_image",
+  },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } }
+    : {}),
 };
 
 // ─────────────────────────────────────────
@@ -77,12 +97,13 @@ export default async function RootLayout({
 
   return (
     <html
-      lang="en"
+      lang="en-IN"
       className={`${inter.variable} ${montserrat.variable} h-full antialiased scroll-smooth`}
       suppressHydrationWarning
       data-scroll-behavior="smooth"
     >
       <body className="min-h-full flex flex-col font-sans" suppressHydrationWarning>
+        <JsonLd data={organizationJsonLd()} />
         {announcementText && <AnnouncementBar text={announcementText} />}
         <Navbar />
         <main className="flex-1">{children}</main>

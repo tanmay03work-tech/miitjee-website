@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,24 +8,12 @@ import * as motion from "framer-motion/client";
 import GalleryPreview from "@/components/home/GalleryPreview";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
-  title: "About MIITJEE Classes | Best JEE NEET Coaching Patna",
-  description: "Learn about MIITJEE Classes' journey, mission, and vision. We are committed to shaping the future of JEE and NEET aspirants with expert faculty and proven results.",
-  openGraph: {
-    title: "About MIITJEE Classes | Best JEE NEET Coaching Patna",
-    description: "Learn about MIITJEE Classes' journey, mission, and vision. We are committed to shaping the future of JEE and NEET aspirants with expert faculty and proven results.",
-    type: "website",
-    url: "https://miitjee.com/about",
-    images: [
-      {
-        url: "/og-image.jpg",
-        width: 1200,
-        height: 630,
-        alt: "MIITJEE Classes",
-      },
-    ],
-  },
-};
+export const metadata: Metadata = pageMeta({
+  title: "About MIITJEE — JEE & NEET Coaching in Jamshedpur Since 2001",
+  description:
+    "MIITJEE has prepared JEE & NEET aspirants in Jamshedpur since 2001. Learn about our journey, mission, founders and the teaching system behind our city-topper results.",
+  path: "/about",
+});
 
 export default async function AboutPage() {
   const supabase = await createClient();

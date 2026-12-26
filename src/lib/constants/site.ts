@@ -3,6 +3,8 @@
 // ─────────────────────────────────────────
 
 export const SITE_NAME = "MIITJEE";
+// Canonical production URL (Vercel redirects miitjee.org → www.miitjee.org)
+export const SITE_URL = "https://www.miitjee.org";
 export const SITE_TAGLINE = "Start Early. Start Fresh. Take a Lead.";
 export const SITE_DESCRIPTION =
   "MIITJEE is Jharkhand's leading coaching institute for JEE, NEET, and Foundation programmes. Expert faculty, proven results, and personalised coaching to help students achieve their dreams.";
@@ -154,6 +156,7 @@ export const FOOTER_LINKS = {
     { label: "Apply Now", href: "/apply" },
   ],
   programs: [
+    { label: "JEE & NEET Coaching in Jamshedpur", href: "/jee-neet-coaching-in-jamshedpur" },
     { label: "JEE Main + Advanced", href: "/programs/jee" },
     { label: "NEET / AIIMS", href: "/programs/neet" },
     { label: "Foundation (Cl. 6–10)", href: "/programs/foundation" },

@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import dynamic from "next/dynamic";
 import { createClient } from "@/lib/supabase/server";
+
+// Title/description/OG come from the root layout defaults (home page)
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 import HeroSection from "@/components/home/HeroSection";
 import StatsSection from "@/components/home/StatsSection";

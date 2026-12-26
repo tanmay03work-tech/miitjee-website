@@ -1,13 +1,17 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
 import Image from "next/image";
 import Link from "next/link";
 import { UserCircle2, Quote, Star } from "lucide-react";
 import PageHero from "@/components/ui/PageHero";
 
-export const metadata = {
-  title: "Testimonials | MIITJEE Classes",
-  description: "Hear what our students and parents have to say about their experience at MIITJEE.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Student & Parent Reviews",
+  description:
+    "Read what students and parents say about MIITJEE, JEE & NEET coaching in Jamshedpur since 2001.",
+  path: "/testimonials",
+});
 
 export default async function TestimonialsPage({
   searchParams,

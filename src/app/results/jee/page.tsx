@@ -1,13 +1,17 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { createClient } from "@/lib/supabase/server";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, UserCircle2, Star, Trophy } from "lucide-react";
 import YearFilter from "../YearFilter";
 
-export const metadata = {
-  title: "JEE Results | MIITJEE Classes — Patna",
-  description: "Explore the top JEE Main and Advanced results achieved by MIITJEE students.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "JEE Main & Advanced Results",
+  description:
+    "Year-wise JEE Main and JEE Advanced results of MIITJEE Jamshedpur students, including IIT and NIT selections.",
+  path: "/results/jee",
+});
 
 export default async function JEEResultsPage({
   searchParams,

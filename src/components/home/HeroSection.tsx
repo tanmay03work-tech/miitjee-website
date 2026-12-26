@@ -21,13 +21,9 @@ export default function HeroSection() {
       }}
     >
       <div className="w-full max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-[60%_40%] gap-12 items-center">
-        {/* LEFT COLUMN */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="flex flex-col items-start"
-        >
+        {/* LEFT COLUMN — rendered visible immediately (no JS fade-in) so the H1 paints fast (LCP) */}
+        <div className="flex flex-col items-start">
+
           {/* Eyebrow */}
           <div 
             className="mb-6 inline-block"
@@ -44,7 +40,7 @@ export default function HeroSection() {
               padding: '6px 16px'
             }}
           >
-            EST. 2001 · JAMSHEDPUR · EASTERN INDIA
+            Best JEE &amp; NEET Coaching in Jamshedpur · Est. 2001
           </div>
 
           {/* Main headline */}
@@ -73,7 +69,7 @@ export default function HeroSection() {
               color: 'var(--text-muted)'
             }}
           >
-            26 Years Legacy · Eastern India&apos;s Most Trusted JEE & NEET Institute
+            26 Years Legacy · Jamshedpur&apos;s Most Trusted IIT-JEE &amp; NEET Coaching Institute
           </p>
 
           {/* Achievement Chips */}
@@ -123,7 +119,7 @@ export default function HeroSection() {
               See All Results <ArrowRight className="ml-2 w-5 h-5" />
             </Link>
           </div>
-        </motion.div>
+        </div>
 
         {/* RIGHT COLUMN (Results Visual) */}
         <motion.div

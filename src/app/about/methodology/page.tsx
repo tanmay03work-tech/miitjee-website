@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import { 
   BookOpen, 
   FileText, 
@@ -11,10 +13,12 @@ import {
 } from "lucide-react";
 import * as motion from "framer-motion/client";
 
-export const metadata = {
-  title: "Methodology & Concept | MIITJEE Classes",
-  description: "Learn about the teaching methodology, support system, and assessment concept behind MIITJEE Classes.",
-};
+export const metadata: Metadata = pageMeta({
+  title: "Teaching Methodology for JEE & NEET",
+  description:
+    "How MIITJEE Jamshedpur teaches: concept classes, small batches, regular tests with analysis, doubt sessions and parent-teacher meetings for JEE & NEET.",
+  path: "/about/methodology",
+});
 
 const FEATURES = [
   {

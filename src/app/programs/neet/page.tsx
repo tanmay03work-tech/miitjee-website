@@ -1,3 +1,4 @@
+import { pageMeta } from "@/lib/seo";
 import { createClient } from '@/lib/supabase/server';
 import { Breadcrumb } from '@/components/ui/breadcrumb';
 import Image from 'next/image';
@@ -5,10 +6,12 @@ import Link from 'next/link';
 import { Stethoscope, Beaker, ArrowRight, CheckCircle2, Phone, Award, Trophy, Star, Activity, Download, ExternalLink } from 'lucide-react';
 import { Metadata } from 'next';
 
-export const metadata: Metadata = {
-  title: 'NEET Medical Coaching | MIITJEE',
-  description: 'Top-tier NEET preparation at MIITJEE. Learn from expert faculty, download free mock papers, and join our successful medical alumni.',
-};
+export const metadata: Metadata = pageMeta({
+  title: "NEET Coaching in Jamshedpur — Medical Entrance Preparation",
+  description:
+    "NEET coaching at MIITJEE Jamshedpur: complete Physics, Chemistry & Biology preparation, NTA-pattern tests, free mock papers and personal mentoring.",
+  path: "/programs/neet",
+});
 
 export default async function NEETPage() {
   const supabase = await createClient();
