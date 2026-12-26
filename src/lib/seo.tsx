@@ -80,7 +80,7 @@ export function organizationJsonLd(): JsonLdObject[] {
       name: SITE_NAME,
       alternateName: ["MIITJEE Classes", "MIITJEE Jamshedpur"],
       url: SITE_URL,
-      logo: `${SITE_URL}/logo.png`,
+      logo: `${SITE_URL}/icon-512.png`,
       image: `${SITE_URL}/opengraph-image`,
       description:
         "MIITJEE is a JEE (Main & Advanced), NEET and Foundation coaching institute in Jamshedpur, Jharkhand, established in 2001, with centres in Sakchi, Sundarnagar, Baridih and Ranchi.",
